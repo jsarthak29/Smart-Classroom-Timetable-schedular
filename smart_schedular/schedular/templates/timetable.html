@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>University Timetable</h2>
+
+<table border="1" cellpadding="10">
+
+<tr>
+
+<th>Department</th>
+<th>Semester</th>
+<th>Section</th>
+<th>Day</th>
+<th>Time</th>
+<th>Subject</th>
+<th>Faculty</th>
+<th>Room</th>
+
+</tr>
+
+
+{% for i in data %}
+
+<tr>
+
+<td>{{i.section.semester.course.department}}</td>
+<td>{{i.section.semester.number}}</td>
+<td>{{i.section.name}}</td>
+
+<td>{{i.day}}</td>
+
+<td>{{i.shift}}</td>
+
+<td>{{i.subject}}</td>
+
+<td>{{i.faculty}}</td>
+
+<td>{{i.classroom}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

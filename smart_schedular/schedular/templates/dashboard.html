@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Smart University Scheduler</h2>
+
+<div>
+
+Subjects: {{subjects}} <br>
+Faculty: {{faculty}} <br>
+Rooms: {{classrooms}} <br>
+Sections: {{sections}}
+
+</div>
+
+<br>
+
+<a href="/generate/">
+<button>Generate Timetable</button>
+</a>
+
+<a href="/timetable/">
+<button>View Timetable</button>
+</a>
+
+{% endblock %}
